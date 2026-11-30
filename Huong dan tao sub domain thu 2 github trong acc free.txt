@@ -1,0 +1,9 @@
+Trên gói GitHub Free, bạn có thể tạo một Organization (Tổ chức) miễn phí. Mỗi Organization hoạt động độc lập và được cấp một tên miền chính thức dạng <ten-organization>.github.io.
+
+Các bước thực hiện:
+1. Tạo Organization: Nhấn vào ảnh đại diện ở góc trên bên phải GitHub, chọn Your organizations, nhấn New organization.
+2. Chọn gói miễn phí: Chọn Create a free organization.
+3. Đặt tên: Nhập tên Organization bạn muốn (ví dụ: mynameee — lưu ý tên này phải chưa có ai dùng trên toàn hệ thống GitHub), nhập email liên hệ và chọn mục đích cá nhân.
+4. Tạo Repository: Bên trong Organization vừa tạo, bấm tạo một repository mới đặt tên trùng khớp hoàn toàn là mynameee.github.io (chế độ Public).
+5. Upload code và bật Pages: Đưa file index.html của bạn lên repo đó, vào Settings, Pages để kích hoạt nhánh main. Website sẽ chạy tại https://mynameee.github.io/.
+Lưu ý nhỏ: Tên của Organization dùng chung không gian tên với tài khoản cá nhân. Nếu mynameee đã có người đăng ký làm username cá nhân hoặc tên Organization khác rồi, bạn sẽ cần thêm ký tự hoặc đổi sang một tên khác còn trống.
